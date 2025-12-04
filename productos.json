@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "nombre": "Refresco",
+        "precio": 25.5,
+        "stock": 100
+    },
+    {
+        "id": 2,
+        "nombre": "Sabritas",
+        "precio": 18.0,
+        "stock": 49
+    },
+    {
+        "id": 3,
+        "nombre": "Galletas",
+        "precio": 15.0,
+        "stock": 59
+    },
+    {
+        "id": 4,
+        "nombre": "Agua",
+        "precio": 12.0,
+        "stock": 80
+    },
+    {
+        "id": 5,
+        "nombre": "Jugo",
+        "precio": 22.0,
+        "stock": 40
+    },
+    {
+        "id": 6,
+        "nombre": "Chocolate",
+        "precio": 10.0,
+        "stock": 100
+    },
+    {
+        "id": 7,
+        "nombre": "Sandwich",
+        "precio": 35.0,
+        "stock": 20
+    },
+    {
+        "id": 8,
+        "nombre": "Cafe",
+        "precio": 28.0,
+        "stock": 30
+    },
+    {
+        "id": 9,
+        "nombre": "Chicle",
+        "precio": 5.0,
+        "stock": 200
+    },
+    {
+        "id": 10,
+        "nombre": "Pan",
+        "precio": 8.5,
+        "stock": 40
+    },
+    {
+        "id": 11,
+        "nombre": "Leche",
+        "precio": 26.0,
+        "stock": 25
+    },
+    {
+        "id": 12,
+        "nombre": "Cereal",
+        "precio": 45.0,
+        "stock": 15
+    }
+]

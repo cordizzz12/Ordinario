@@ -1,0 +1,14 @@
+[
+  {
+    "id": "101",
+    "nombre": "JuanPerez",
+    "password": "admin123",
+    "rol": 1
+  },
+  {
+    "id": "202",
+    "nombre": "MariaLopez",
+    "password": "cajero1",
+    "rol": 2
+  }
+]

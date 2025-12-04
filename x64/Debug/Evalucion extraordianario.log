@@ -1,0 +1,5 @@
+﻿  Evalucion extraordianario.cpp
+C:\Users\Deathmask\source\repos\Evalucion extraordianario\Evalucion extraordianario\Evalucion extraordianario.cpp(268,45): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+C:\Users\Deathmask\source\repos\Evalucion extraordianario\Evalucion extraordianario\Evalucion extraordianario.cpp(269,50): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+C:\Users\Deathmask\source\repos\Evalucion extraordianario\Evalucion extraordianario\Evalucion extraordianario.cpp(270,50): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+  Evalucion extraordianario.vcxproj -> C:\Users\Deathmask\source\repos\Evalucion extraordianario\x64\Debug\Evalucion extraordianario.exe

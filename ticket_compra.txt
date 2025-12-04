@@ -1,0 +1,10 @@
+=== TICKET DE VENTA ===
+UNIVERSIDAD MODELO SHOP
+-----------------------
+Sabritas x1 = $18
+Galletas x1 = $15
+-----------------------
+TOTAL: $33
+PAGO:  $35
+CAMBIO:$2
+Gracias por su compra!
